@@ -60,4 +60,4 @@ td,th{overflow-wrap:anywhere}
 .history-feature-media img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:var(--paper,#f3f6f8)}
 .history-feature-media figcaption{margin-top:10px;line-height:1.5}
 .history-feature-links{margin-top:20px}
-.timeline-image-note{display:block;font-size:.75rem;font-weight:400;line-height:1.4;color:#405665;margin-top:6px}
+.timeline-image-note{display:block;grid-column:2 / -1;font-size:.75rem;font-weight:400;line-height:1.4;color:#405665;margin-top:6px}
