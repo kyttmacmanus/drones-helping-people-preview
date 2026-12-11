@@ -341,6 +341,37 @@
       "limitations": "The photogrammetric DTM is separate from the logged IF1200A LiDAR acquisition. Ground-control activity does not by itself establish independent checkpoint accuracy, bare-earth validation, calibrated NDVI or agricultural outcomes.",
       "display_products": [],
       "display_note": "Images are selected views of the mapping products. Original datasets are not distributed here."
+    },
+    {
+      "case_study_id": "maui-flood-mapping",
+      "title": "Maui road observations and flood-risk teaching",
+      "place": "Maui, Hawaii",
+      "products": [
+        "3D mesh (I3S)",
+        "Digital surface model (DSM)",
+        "Digital terrain model (DTM)",
+        "Orthomosaic",
+        "Photogrammetric point cloud (LAS)",
+        "Photogrammetric point cloud (LAZ)",
+        "Point-cloud viewer",
+        "Textured 3D mesh (OBJ)"
+      ],
+      "source_platforms": [
+        "Columbia University"
+      ],
+      "source_links": [
+        {
+          "title": "Flood Watch Report: Maui Heavy Rainfall Analysis",
+          "url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html"
+        },
+        {
+          "title": "TOPS-T SCHOOL Disasters module and contributor record",
+          "url": "https://zenodo.org/records/18189979"
+        }
+      ],
+      "limitations": "Two April 2024 road-survey missions have archived photogrammetric products. The selected photographs are local context for rainfall teaching; they do not establish flood depths, engineering validity or emergency-response outcomes.",
+      "display_products": [],
+      "display_note": "Images are selected views of the mapping products. Original datasets are not distributed here."
     }
   ]
 }

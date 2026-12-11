@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-10-28",
+  "reviewed_on": "2026-12-11",
   "policy": "Exact intentionally public destinations; authentication-free retrieval is recorded in PUBLIC_EXTERNAL_LINK_AUDIT.csv. No workspace destinations are approved.",
   "references": [
     {
@@ -35,6 +35,18 @@
     {
       "url": "https://www.arcgis.com/home/item.html?id=d734d8103cfe4bac9738969ef744617e",
       "purpose": "William Paterson intentionally public ArcGIS teaching product; public access verified through item REST metadata",
+      "decision": "keep",
+      "verified_public": true
+    },
+    {
+      "url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html",
+      "purpose": "Flood Watch Report: Maui Heavy Rainfall Analysis",
+      "decision": "keep",
+      "verified_public": true
+    },
+    {
+      "url": "https://zenodo.org/records/18189979",
+      "purpose": "TOPS-T SCHOOL Disasters module and contributor record",
       "decision": "keep",
       "verified_public": true
     }

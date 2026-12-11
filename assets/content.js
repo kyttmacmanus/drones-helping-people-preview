@@ -7,6 +7,7 @@ window.DRONE_PROGRAM_AREAS = [
     "case_studies": [
       "black-rock-forest",
       "callicoon",
+      "maui-flood-mapping",
       "lamont-instruction",
       "william-paterson",
       "hemlock-hill",
@@ -66,9 +67,11 @@ window.DRONE_CASE_STUDIES = [
     "question": "How can students connect field observations with spatial analysis?",
     "contribution": "Field observations, terrain and vegetation analyses, 3D models and a student StoryMap.",
     "credit": "CIESIN · Columbia University · Kytt MacManus · Juan Nathaniel · SDEV3450 students",
-    "cover_plate_id": "archive-callicoon-contours",
+    "cover_plate_id": "history-callicoon-group",
     "visual_plate_ids": [
-      "archive-callicoon-contours"
+      "history-callicoon-fieldwork",
+      "archive-callicoon-contours",
+      "archive-callicoon-relief"
     ],
     "details": "The 2021 Provost Emerging Technology Grant supported equipment for Drones and AR/VR for 3D Modeling in GIS. Earth Institute Course Support funded travel and accommodation. These were distinct forms of support.",
     "public_sources": [
@@ -82,48 +85,105 @@ window.DRONE_CASE_STUDIES = [
       "teaching"
     ],
     "cover": {
-      "alt_text": "Student contour map of the mapped Callicoon area, with a scale bar and basemap credit.",
-      "caption": "Contour map produced by SDEV3450 students from the Callicoon mapping exercise. Canopy and reconstruction artifacts remain visible.",
-      "capture_date": "2022-04",
-      "credit": "SDEV3450 student project team · Columbia University",
-      "date": "April 4–5, 2022 fieldwork",
-      "date_basis": "Date from project documentation or a published account; the exact day is not always known.",
-      "date_precision": "month",
-      "date_role": "fieldwork-period",
-      "height": 1700,
-      "id": "archive-callicoon-contours",
-      "image": "assets/discovery-archive/archive-callicoon-contours.jpg",
+      "alt_text": "Students and instructors gathered along a wooden balcony at the Callicoon field site.",
+      "camera_make": "DJI",
+      "camera_model": "FC2220",
+      "caption": "The SDEV3450 field group in Callicoon on April 5, 2022. Kytt MacManus and teaching assistant Juan Nathaniel led the two-day exercise connecting aerial observations with student spatial analysis.",
+      "capture_date": "2022-04-05",
+      "capture_time": "15:22:17",
+      "credit": "Columbia University / CIESIN / SDEV3450 project camera archive",
+      "date": "2022-04-05",
+      "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+      "date_precision": "day",
+      "date_role": "camera-capture",
+      "event": "SDEV3450 Callicoon field exercise, April 4-5, 2022",
+      "height": 971,
+      "id": "history-callicoon-group",
+      "image": "assets/history-2026/history-callicoon-group.jpg",
       "institutional_partners": [
-        "Columbia University"
+        "Columbia University",
+        "CIESIN"
       ],
-      "kind": "Map / analysis",
+      "kind": "Workshop photograph",
       "metadata_schema_version": 2,
       "place": "Callicoon",
       "place_groups": [
         "Callicoon"
       ],
       "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
-      "product_type": "Map / analysis",
+      "product_type": "Workshop photograph",
       "program_areas": [
         "teaching"
       ],
-      "program_or_course": "SDEV3450",
-      "project": "Callicoon student fieldwork",
+      "program_or_course": "SDEV3450 Spatial Analysis for Sustainable Development",
+      "project": "callicoon",
+      "public_reference_url": "https://news.climate.columbia.edu/2022/05/18/drone-enabled-geospatial-data-analysis/",
       "publication_status": "approved_display_derivative",
       "rights_status": "institutional_archive_approved",
+      "sensor": "Visible-light camera",
       "source_label": "Columbia University",
       "source_platform": "Project photographs and products",
-      "thumb": "assets/discovery-archive/archive-callicoon-contours-thumb.jpg",
-      "title": "Callicoon student contour layout",
+      "thumb": "assets/history-2026/history-callicoon-group-thumb.jpg",
+      "timezone": "unknown",
+      "title": "SDEV3450 Callicoon field group",
       "topics": [
-        "mapping",
-        "teaching",
-        "terrain"
+        "field-methods",
+        "teaching"
       ],
-      "uncertainty": "An educational processing output, not independently validated terrain or contour accuracy. Fine contours and canopy/reconstruction artifacts must not be interpreted as survey accuracy.",
+      "uncertainty": "Documentary field photograph; it does not measure student learning or environmental outcomes. Original editorial crop is retained without changing the scene. Camera timezone and any independently calibrated measurement accuracy are not established.",
       "width": 2200
     },
     "visuals": [
+      {
+        "alt_text": "Aerial view of a Callicoon field site with open ground, trees, buildings, remaining snow and small field participants.",
+        "camera_make": "DJI",
+        "camera_model": "FC2220",
+        "caption": "An aerial camera view of the Callicoon field site on April 5, 2022. Students combined drone imagery with ground observations during SDEV3450 fieldwork supported by the 2021 teaching award.",
+        "capture_date": "2022-04-05",
+        "capture_time": "14:56:43",
+        "credit": "Columbia University / CIESIN / SDEV3450 project camera archive",
+        "date": "2022-04-05",
+        "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+        "date_precision": "day",
+        "date_role": "camera-capture",
+        "event": "SDEV3450 Callicoon field exercise, April 4-5, 2022",
+        "height": 1650,
+        "id": "history-callicoon-fieldwork",
+        "image": "assets/history-2026/history-callicoon-fieldwork.jpg",
+        "institutional_partners": [
+          "Columbia University",
+          "CIESIN"
+        ],
+        "kind": "Aerial photograph",
+        "metadata_schema_version": 2,
+        "place": "Callicoon",
+        "place_groups": [
+          "Callicoon"
+        ],
+        "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+        "product_type": "Aerial photograph",
+        "program_areas": [
+          "teaching"
+        ],
+        "program_or_course": "SDEV3450 Spatial Analysis for Sustainable Development",
+        "project": "callicoon",
+        "public_reference_url": "https://news.climate.columbia.edu/2022/05/18/drone-enabled-geospatial-data-analysis/",
+        "publication_status": "approved_display_derivative",
+        "rights_status": "institutional_archive_approved",
+        "sensor": "Visible-light camera",
+        "source_label": "Columbia University",
+        "source_platform": "Project photographs and products",
+        "thumb": "assets/history-2026/history-callicoon-fieldwork-thumb.jpg",
+        "timezone": "unknown",
+        "title": "Callicoon student fieldwork from above",
+        "topics": [
+          "aerial-imagery",
+          "field-methods",
+          "teaching"
+        ],
+        "uncertainty": "Visible-light source photograph, not an orthomosaic, calibrated NDVI raster or independent assessment of vegetation health. The image was captured in 2022, following the 2021 equipment award. Camera timezone and any independently calibrated measurement accuracy are not established.",
+        "width": 2200
+      },
       {
         "alt_text": "Student contour map of the mapped Callicoon area, with a scale bar and basemap credit.",
         "caption": "Contour map produced by SDEV3450 students from the Callicoon mapping exercise. Canopy and reconstruction artifacts remain visible.",
@@ -164,6 +224,234 @@ window.DRONE_CASE_STUDIES = [
           "terrain"
         ],
         "uncertainty": "An educational processing output, not independently validated terrain or contour accuracy. Fine contours and canopy/reconstruction artifacts must not be interpreted as survey accuracy.",
+        "width": 2200
+      },
+      {
+        "alt_text": "Student shaded-relief map of the drone-mapped Callicoon area and surrounding terrain.",
+        "caption": "SDEV3450 students combined the drone-mapped area with surrounding terrain in a shaded-relief map.",
+        "capture_date": "2022-04",
+        "credit": "SDEV3450 student project team · Columbia University",
+        "date": "April 4–5, 2022 fieldwork",
+        "date_basis": "Date from project documentation or a published account; the exact day is not always known.",
+        "date_precision": "month",
+        "date_role": "fieldwork-period",
+        "height": 1700,
+        "id": "archive-callicoon-relief",
+        "image": "assets/discovery-archive/archive-callicoon-relief.jpg",
+        "institutional_partners": [
+          "Columbia University"
+        ],
+        "kind": "Terrain model",
+        "metadata_schema_version": 2,
+        "place": "Callicoon",
+        "place_groups": [
+          "Callicoon"
+        ],
+        "processing_context": "Elevation product. Grid resolution and whether the model represents bare earth require separate checks.",
+        "product_type": "Terrain model",
+        "program_areas": [
+          "teaching"
+        ],
+        "program_or_course": "SDEV3450",
+        "project": "Callicoon student fieldwork",
+        "publication_status": "approved_display_derivative",
+        "rights_status": "institutional_archive_approved",
+        "source_label": "Columbia University",
+        "source_platform": "Project photographs and products",
+        "thumb": "assets/discovery-archive/archive-callicoon-relief-thumb.jpg",
+        "title": "Callicoon student shaded-relief layout",
+        "topics": [
+          "mapping",
+          "teaching",
+          "terrain"
+        ],
+        "uncertainty": "Display of an educational processing output. The drone coverage and contextual terrain have different extents; no independent accuracy assessment is available.",
+        "width": 2200
+      }
+    ],
+    "visual_label": "Project account"
+  },
+  {
+    "id": "maui-flood-mapping",
+    "title": "Maui road observations and flood-risk teaching",
+    "place": "Maui, Hawaii",
+    "period": "April 2024 fieldwork; continuing educational use",
+    "status": "completed",
+    "program_areas": [
+      "teaching"
+    ],
+    "topics": [
+      "teaching",
+      "field-methods",
+      "open-science",
+      "flooding"
+    ],
+    "summary": "April 2024 Maui fieldwork documented road conditions with drone imagery. The observations became part of TOPS SCHOOL teaching about heavy rainfall, terrain and population exposure.",
+    "question": "How can local aerial observations complement satellite rainfall and population data in a reproducible learning exercise?",
+    "contribution": "Road photographs, aerial imagery and photogrammetric products provide local context for a published open-science lesson that combines rainfall and demographic data.",
+    "credit": "CIESIN · Columbia University · NASA TOPS Training / SCHOOL · Kytt MacManus and the SCHOOL team",
+    "cover_plate_id": "history-maui-aerial-road",
+    "visual_plate_ids": [
+      "history-maui-road-context",
+      "history-maui-aerial-road"
+    ],
+    "details": "The fieldwork took place in April 2024. The published Flood Watch Report examines the January 16, 2024 rainfall event and uses later road observations as local context. Photographic observations and processed surfaces do not establish flood depths, engineering condition, causation or emergency-response outcomes. The ground photograph and aerial view are not aligned for a before-and-after comparison.",
+    "public_sources": [
+      {
+        "title": "Flood Watch Report: Maui Heavy Rainfall Analysis",
+        "url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html"
+      },
+      {
+        "title": "TOPS-T SCHOOL Disasters module and contributor record",
+        "url": "https://zenodo.org/records/18189979"
+      }
+    ],
+    "related_page": "teaching.html#maui",
+    "cover": {
+      "alt_text": "Overhead visible-light photograph of a Maui road segment and closure barriers, with dry ground and vegetation on either side.",
+      "camera_make": "DJI",
+      "camera_model": "M3T",
+      "caption": "A visible-light drone photograph of a Maui road segment, closure barriers and surrounding vegetation on April 14, 2024. The image documents local conditions for open-science teaching.",
+      "capture_date": "2024-04-14",
+      "capture_time": "17:18:11",
+      "credit": "CIESIN / Columbia University project archive",
+      "date": "2024-04-14",
+      "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+      "date_precision": "day",
+      "date_role": "capture",
+      "event": "April 2024 SCHOOL Maui field observations",
+      "height": 1650,
+      "id": "history-maui-aerial-road",
+      "image": "assets/history-2026/history-maui-aerial-road.jpg",
+      "institutional_partners": [
+        "CIESIN",
+        "Columbia University"
+      ],
+      "kind": "Aerial photograph",
+      "lens": "4.4 mm focal length; f/2.8 (source EXIF)",
+      "metadata_schema_version": 2,
+      "place": "Maui",
+      "place_groups": [
+        "Maui"
+      ],
+      "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+      "product_type": "Aerial photograph",
+      "program_areas": [
+        "teaching"
+      ],
+      "program_or_course": "NASA TOPS SCHOOL / Disasters",
+      "project": "Maui flood mapping and open-science teaching",
+      "public_reference_url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html",
+      "publication_status": "approved_display_derivative",
+      "rights_status": "institutional_archive_approved",
+      "sensor": "Visible-light RGB camera",
+      "source_label": "Columbia University",
+      "source_platform": "Project photographs and products",
+      "thumb": "assets/history-2026/history-maui-aerial-road-thumb.jpg",
+      "title": "Aerial road observations in Maui",
+      "topics": [
+        "disaster-science",
+        "field-methods",
+        "teaching"
+      ],
+      "uncertainty": "A single visible-light source frame, not an orthomosaic, calibrated thermal measurement, registered flood map or independent accuracy assessment. It is not assumed to show the identical crossing in the ground photograph. Camera-clock timezone and individual operator are not established.",
+      "width": 2200
+    },
+    "visuals": [
+      {
+        "alt_text": "Damaged pavement and two exposed metal culverts across a rocky channel in Maui, with vegetation and mountains behind.",
+        "caption": "A damaged road and exposed culverts in Maui, photographed by Kytt MacManus. The April 2024 image supplies local infrastructure context for the SCHOOL flood-analysis lesson.",
+        "capture_date": "2024-04",
+        "credit": "Kytt MacManus; CIESIN / Columbia University",
+        "date": "April 2024",
+        "date_basis": "Date from project documentation or a published account; the exact day is not always known.",
+        "date_precision": "month",
+        "date_role": "documented-image-period",
+        "event": "April 2024 SCHOOL Maui field observations",
+        "height": 1158,
+        "id": "history-maui-road-context",
+        "image": "assets/history-2026/history-maui-road-context.jpg",
+        "institutional_partners": [
+          "CIESIN",
+          "Columbia University"
+        ],
+        "kind": "Field photograph",
+        "metadata_schema_version": 2,
+        "photographer": "Kytt MacManus",
+        "place": "Maui",
+        "place_groups": [
+          "Maui"
+        ],
+        "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+        "product_type": "Field photograph",
+        "program_areas": [
+          "teaching"
+        ],
+        "program_or_course": "NASA TOPS SCHOOL / Disasters",
+        "project": "Maui flood mapping and open-science teaching",
+        "public_reference_url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html",
+        "publication_status": "approved_display_derivative",
+        "rights_status": "owned",
+        "source_label": "Columbia University",
+        "source_platform": "Project photographs and products",
+        "thumb": "assets/history-2026/history-maui-road-context-thumb.jpg",
+        "title": "Road and exposed culverts in Maui",
+        "topics": [
+          "disaster-science",
+          "field-methods",
+          "teaching"
+        ],
+        "uncertainty": "A later infrastructure photograph, not a measurement of the January 2024 flood extent. Exact capture date, camera and timezone are not established.",
+        "width": 1568
+      },
+      {
+        "alt_text": "Overhead visible-light photograph of a Maui road segment and closure barriers, with dry ground and vegetation on either side.",
+        "camera_make": "DJI",
+        "camera_model": "M3T",
+        "caption": "A visible-light drone photograph of a Maui road segment, closure barriers and surrounding vegetation on April 14, 2024. The image documents local conditions for open-science teaching.",
+        "capture_date": "2024-04-14",
+        "capture_time": "17:18:11",
+        "credit": "CIESIN / Columbia University project archive",
+        "date": "2024-04-14",
+        "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+        "date_precision": "day",
+        "date_role": "capture",
+        "event": "April 2024 SCHOOL Maui field observations",
+        "height": 1650,
+        "id": "history-maui-aerial-road",
+        "image": "assets/history-2026/history-maui-aerial-road.jpg",
+        "institutional_partners": [
+          "CIESIN",
+          "Columbia University"
+        ],
+        "kind": "Aerial photograph",
+        "lens": "4.4 mm focal length; f/2.8 (source EXIF)",
+        "metadata_schema_version": 2,
+        "place": "Maui",
+        "place_groups": [
+          "Maui"
+        ],
+        "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+        "product_type": "Aerial photograph",
+        "program_areas": [
+          "teaching"
+        ],
+        "program_or_course": "NASA TOPS SCHOOL / Disasters",
+        "project": "Maui flood mapping and open-science teaching",
+        "public_reference_url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html",
+        "publication_status": "approved_display_derivative",
+        "rights_status": "institutional_archive_approved",
+        "sensor": "Visible-light RGB camera",
+        "source_label": "Columbia University",
+        "source_platform": "Project photographs and products",
+        "thumb": "assets/history-2026/history-maui-aerial-road-thumb.jpg",
+        "title": "Aerial road observations in Maui",
+        "topics": [
+          "disaster-science",
+          "field-methods",
+          "teaching"
+        ],
+        "uncertainty": "A single visible-light source frame, not an orthomosaic, calibrated thermal measurement, registered flood map or independent accuracy assessment. It is not assumed to show the identical crossing in the ground photograph. Camera-clock timezone and individual operator are not established.",
         "width": 2200
       }
     ],
@@ -2141,13 +2429,14 @@ window.DRONE_CASE_STUDIES = [
       "balloon-mapping",
       "field-gis"
     ],
-    "homepage_treatment": "compact",
-    "summary": "Students from three Columbia GIS courses used low-cost balloon cameras, GPS and mobile field observations at Black Rock Forest.",
+    "summary": "In October 2017, students from three Columbia GIS courses used helium balloons, cameras, GPS and mobile mapping to investigate forest conditions at Black Rock Forest.",
     "question": "How can students combine balloon imagery with ground observations?",
     "contribution": "Approximately 35 students worked with Public Lab balloon kits, true-color and modified infrared cameras, GPS and Collector for ArcGIS. Tree observations included hemlock woolly adelgid indicators and diameter measurements.",
     "credit": "CIESIN · Columbia University · Kytt MacManus · Dara Mendeloff · Greg Yetman · Sara Lytle · Christina Paton · Gina Dinnegan · Fall 2017 GIS students",
-    "cover_plate_id": null,
-    "visual_plate_ids": [],
+    "cover_plate_id": "history-brf-field-group",
+    "visual_plate_ids": [
+      "history-brf-field-group"
+    ],
     "details": "An Earth Institute Course Support Grant funded the Fall 2017 visit. Kytt MacManus, Dara Mendeloff and Greg Yetman instructed the courses, with teaching assistants Sara Lytle and Christina Paton; Gina Dinnegan helped organize the trip. Students used Mobius Action Cams with true-color and modified infrared cameras at the Upper Reservoir. High winds limited the balloon operation, but the group collected usable images and ground observations. This work preceded the later drone-teaching program.",
     "public_sources": [
       {
@@ -2159,8 +2448,110 @@ window.DRONE_CASE_STUDIES = [
     "program_areas": [
       "teaching"
     ],
-    "cover": null,
-    "visuals": [],
+    "cover": {
+      "alt_text": "A field group beside a reservoir with two red helium balloons and aerial-mapping equipment.",
+      "camera_make": "NIKON CORPORATION",
+      "camera_model": "NIKON D3200",
+      "caption": "Students and instructors with two helium balloons at Black Rock Forest on October 28, 2017. The balloon cameras accompanied GPS and mobile field observations.",
+      "capture_date": "2017-10-28",
+      "capture_time": "12:16:38",
+      "credit": "Gina Dinnegan / Columbia University / CIESIN",
+      "date": "2017-10-28",
+      "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+      "date_precision": "day",
+      "date_role": "camera-capture",
+      "event": "Black Rock Forest field trip, October 28, 2017",
+      "height": 1630,
+      "id": "history-brf-field-group",
+      "image": "assets/history-2026/history-brf-field-group.jpg",
+      "institutional_partners": [
+        "Columbia University",
+        "CIESIN"
+      ],
+      "kind": "Workshop photograph",
+      "metadata_schema_version": 2,
+      "photographer": "Gina Dinnegan",
+      "place": "Black Rock Forest",
+      "place_groups": [
+        "Black Rock Forest"
+      ],
+      "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+      "product_type": "Workshop photograph",
+      "program_areas": [
+        "teaching"
+      ],
+      "program_or_course": "Three Columbia GIS courses, Fall 2017",
+      "project": "black-rock-forest",
+      "public_reference_url": "https://news.climate.columbia.edu/2017/12/19/students-practice-gis-remote-sensing-field-work-black-rock-forest/",
+      "publication_status": "approved_display_derivative",
+      "rights_status": "institutional_archive_approved",
+      "sensor": "Visible-light camera",
+      "source_label": "Columbia University",
+      "source_platform": "Project photographs and products",
+      "thumb": "assets/history-2026/history-brf-field-group-thumb.jpg",
+      "timezone": "unknown",
+      "title": "Black Rock Forest balloon-mapping field group",
+      "topics": [
+        "balloon-mapping",
+        "field-gis",
+        "teaching"
+      ],
+      "uncertainty": "Historical balloon aerial-mapping instruction, not a UAS mission or a validated vegetation-health or positional-accuracy result. Camera timezone and any independently calibrated measurement accuracy are not established.",
+      "width": 2200
+    },
+    "visuals": [
+      {
+        "alt_text": "A field group beside a reservoir with two red helium balloons and aerial-mapping equipment.",
+        "camera_make": "NIKON CORPORATION",
+        "camera_model": "NIKON D3200",
+        "caption": "Students and instructors with two helium balloons at Black Rock Forest on October 28, 2017. The balloon cameras accompanied GPS and mobile field observations.",
+        "capture_date": "2017-10-28",
+        "capture_time": "12:16:38",
+        "credit": "Gina Dinnegan / Columbia University / CIESIN",
+        "date": "2017-10-28",
+        "date_basis": "Date from camera metadata. A time zone is shown only when documented.",
+        "date_precision": "day",
+        "date_role": "camera-capture",
+        "event": "Black Rock Forest field trip, October 28, 2017",
+        "height": 1630,
+        "id": "history-brf-field-group",
+        "image": "assets/history-2026/history-brf-field-group.jpg",
+        "institutional_partners": [
+          "Columbia University",
+          "CIESIN"
+        ],
+        "kind": "Workshop photograph",
+        "metadata_schema_version": 2,
+        "photographer": "Gina Dinnegan",
+        "place": "Black Rock Forest",
+        "place_groups": [
+          "Black Rock Forest"
+        ],
+        "processing_context": "Field photograph or camera observation; interpret it with the date, credit and notes.",
+        "product_type": "Workshop photograph",
+        "program_areas": [
+          "teaching"
+        ],
+        "program_or_course": "Three Columbia GIS courses, Fall 2017",
+        "project": "black-rock-forest",
+        "public_reference_url": "https://news.climate.columbia.edu/2017/12/19/students-practice-gis-remote-sensing-field-work-black-rock-forest/",
+        "publication_status": "approved_display_derivative",
+        "rights_status": "institutional_archive_approved",
+        "sensor": "Visible-light camera",
+        "source_label": "Columbia University",
+        "source_platform": "Project photographs and products",
+        "thumb": "assets/history-2026/history-brf-field-group-thumb.jpg",
+        "timezone": "unknown",
+        "title": "Black Rock Forest balloon-mapping field group",
+        "topics": [
+          "balloon-mapping",
+          "field-gis",
+          "teaching"
+        ],
+        "uncertainty": "Historical balloon aerial-mapping instruction, not a UAS mission or a validated vegetation-health or positional-accuracy result. Camera timezone and any independently calibrated measurement accuracy are not established.",
+        "width": 2200
+      }
+    ],
     "visual_label": "Field GIS and balloon mapping"
   },
   {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "release_version": "6.1",
-  "release_date": "2026-11-23",
+  "release_date": "2026-12-11",
   "purpose": "Positive deployment allowlist. Reviewed catalog media and its named responsive derivatives are added from the current public catalog; no recursive source/archive publication is permitted.",
   "root_files": [
     ".nojekyll",
@@ -118,5 +118,5 @@
     "uncertainty",
     "width"
   ],
-  "asset_cache_version": "6.1-20261123-review2"
+  "asset_cache_version": "6.1-20261211"
 }

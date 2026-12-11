@@ -7,6 +7,7 @@
       "case_studies": [
         "black-rock-forest",
         "callicoon",
+        "maui-flood-mapping",
         "lamont-instruction",
         "william-paterson",
         "hemlock-hill",
@@ -53,6 +54,9 @@
   ],
   "case_memberships": {
     "callicoon": [
+      "teaching"
+    ],
+    "maui-flood-mapping": [
       "teaching"
     ],
     "lamont-instruction": [

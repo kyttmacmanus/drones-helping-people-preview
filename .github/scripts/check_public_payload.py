@@ -8,6 +8,7 @@ import html
 import json
 import re
 import shutil
+import sys
 from urllib.parse import unquote, urlsplit
 from PIL import Image
 
@@ -18,6 +19,8 @@ args=parser.parse_args()
 read = lambda path: json.loads(path.read_text(encoding='utf-8-sig'))
 policy = read(ROOT / '.github/deployment.json')
 assert 'v='+policy['asset_cache_version'] in (ROOT/'assets/branding.js').read_text(encoding='utf-8')
+# A read-only check must not leave untracked bytecode in the publish checkout.
+sys.dont_write_bytecode = True
 from audit_public_copy import audit_site
 assert not audit_site(ROOT,read(ROOT/'.github/public-copy-policy.json')),'Public-copy policy failed'
 allowed = set(policy['root_files'] + policy['asset_files'] + policy['data_files'])

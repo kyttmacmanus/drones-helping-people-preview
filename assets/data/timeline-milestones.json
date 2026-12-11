@@ -16,9 +16,22 @@
       ],
       "title": "Balloon mapping and field GIS",
       "summary": "Students from three Columbia GIS courses combined balloon aerial imagery with GPS and mobile field observations at Black Rock Forest.",
-      "plate_id": null,
+      "plate_id": "history-brf-field-group",
       "details": "Public Lab balloon kits carried visible and modified-infrared cameras. High winds limited the balloon operation; usable images and ground observations supported GIS instruction.",
-      "destination": "#black-rock-forest"
+      "image_caption": "Black Rock Forest, October 28, 2017. Photo: Gina Dinnegan.",
+      "public_sources": [
+        {
+          "title": "Columbia account of the October 2017 fieldwork and photo credits",
+          "url": "https://news.climate.columbia.edu/2017/12/19/students-practice-gis-remote-sensing-field-work-black-rock-forest/"
+        }
+      ],
+      "destination": "explore.html?plate=history-brf-field-group#catalog",
+      "image": {
+        "image": "assets/history-2026/history-brf-field-group.jpg",
+        "alt_text": "A field group beside a reservoir with two red helium balloons and aerial-mapping equipment.",
+        "width": 2200,
+        "height": 1630
+      }
     },
     {
       "id": "provost-2021",
@@ -34,10 +47,23 @@
       ],
       "title": "Equipment for drone and 3D GIS teaching",
       "summary": "Columbia's Emerging Technology Grant supported drone and visualization equipment for GIS teaching.",
-      "plate_id": null,
+      "plate_id": "history-callicoon-fieldwork",
       "visual_label": "Teaching capability",
-      "details": "The grant supported Drones and AR/VR for 3D Modeling in GIS. Later course fieldwork used that equipment for aerial observation and spatial analysis.",
-      "destination": "#callicoon"
+      "details": "The grant supported Drones and AR/VR for 3D Modeling in GIS. Later course fieldwork used that equipment for aerial observation and spatial analysis. The photograph shows April 2022 fieldwork rather than a 2021 event.",
+      "image_caption": "April 5, 2022 fieldwork enabled by the 2021 award.",
+      "public_sources": [
+        {
+          "title": "Columbia account of the Callicoon fieldwork",
+          "url": "https://news.climate.columbia.edu/2022/05/18/drone-enabled-geospatial-data-analysis/"
+        }
+      ],
+      "destination": "explore.html?plate=history-callicoon-fieldwork#catalog",
+      "image": {
+        "image": "assets/history-2026/history-callicoon-fieldwork.jpg",
+        "alt_text": "Aerial view of a Callicoon field site with open ground, trees, buildings, remaining snow and small field participants.",
+        "width": 2200,
+        "height": 1650
+      }
     },
     {
       "id": "callicoon-2022",
@@ -53,9 +79,21 @@
       ],
       "title": "Callicoon field exercise",
       "summary": "SDEV3450 students collected drone imagery and field observations during a two-day exercise and used the data to develop spatial analyses.",
-      "plate_id": null,
+      "plate_id": "history-callicoon-group",
       "details": "Kytt MacManus and teaching assistant Juan Nathaniel led the field exercise. Students developed spatial analyses and a joint StoryMap.",
-      "destination": "#callicoon"
+      "public_sources": [
+        {
+          "title": "Columbia account of the Callicoon fieldwork",
+          "url": "https://news.climate.columbia.edu/2022/05/18/drone-enabled-geospatial-data-analysis/"
+        }
+      ],
+      "destination": "explore.html?plate=history-callicoon-group#catalog",
+      "image": {
+        "image": "assets/history-2026/history-callicoon-group.jpg",
+        "alt_text": "Students and instructors gathered along a wooden balcony at the Callicoon field site.",
+        "width": 2200,
+        "height": 971
+      }
     },
     {
       "id": "staten-island-2023",
@@ -79,6 +117,41 @@
         "alt_text": "Participants and a marked landing pad on the 60 Hannah Street rooftop.",
         "width": 1275,
         "height": 1700
+      }
+    },
+    {
+      "id": "maui-2024",
+      "year": "2024",
+      "date_label": "April 2024",
+      "date_precision": "month",
+      "status": "completed",
+      "program_areas": [
+        "teaching"
+      ],
+      "case_studies": [
+        "maui-flood-mapping"
+      ],
+      "title": "Maui road mapping and open-science teaching",
+      "summary": "Road-survey imagery contributes local observations to a TOPS SCHOOL lesson about heavy rainfall and population exposure.",
+      "plate_id": "history-maui-aerial-road",
+      "image_caption": "Maui road survey, April 14, 2024.",
+      "details": "The April field observations provide local context for a lesson examining the January 2024 rainfall event. The lesson combines satellite rainfall and demographic information; the road images do not measure flood depth or establish a response outcome.",
+      "public_sources": [
+        {
+          "title": "Flood Watch Report: Maui Heavy Rainfall Analysis",
+          "url": "https://ciesin-geospatial.github.io/TOPSTSCHOOL-disasters/m303-maui-flood-analysis.html"
+        },
+        {
+          "title": "TOPS-T SCHOOL Disasters module and contributor record",
+          "url": "https://zenodo.org/records/18189979"
+        }
+      ],
+      "destination": "explore.html?plate=history-maui-aerial-road#catalog",
+      "image": {
+        "image": "assets/history-2026/history-maui-aerial-road.jpg",
+        "alt_text": "Overhead visible-light photograph of a Maui road segment and closure barriers, with dry ground and vegetation on either side.",
+        "width": 2200,
+        "height": 1650
       }
     },
     {
