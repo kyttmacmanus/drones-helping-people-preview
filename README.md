@@ -8,6 +8,8 @@ Descriptions distinguish field activities, processed products and research outco
 
 Photograph thumbnails preserve the full frame so that people and equipment are not cropped to fill fixed image boxes.
 
+Published reading pages use Cloudflare Web Analytics for aggregate traffic and performance statistics. Local previews, browser automation, Do Not Track, Global Privacy Control and explicit `analytics=off` visits skip the tracker. The public site tag is an analytics identifier, not an account credential.
+
 Append `?edition=efpl` for the Environmental Flow Physics Laboratory perspective. Credits remain specific to each project and collaboration. The Mtukuzi educational contribution links to TOPSTSCHOOL.
 
 GitHub Pages publishes this website from the repository root. V6.1 begins a clean public Git baseline; development history and complete research provenance are retained privately. Deployment checks validate the public data fields, image permissions, embedded metadata and wording before publishing. Older copies, forks and cached commit views may persist outside this branch.

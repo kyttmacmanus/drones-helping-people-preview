@@ -53,7 +53,8 @@
     "assets/identity/dhp-mark-light.svg",
     "assets/identity/dhp-mark.svg",
     "assets/highbridge/highbridge-orthomosaic.jpg",
-    "assets/highbridge/highbridge-tower-mesh.jpg"
+    "assets/highbridge/highbridge-tower-mesh.jpg",
+    "assets/analytics.js"
   ],
   "data_files": [
     "assets/data/catalog-summary.json",
@@ -118,5 +119,12 @@
     "uncertainty",
     "width"
   ],
-  "asset_cache_version": "6.1-20261211-review2"
+  "asset_cache_version": "6.1-20261211-analytics",
+  "analytics": {
+    "provider": "cloudflare",
+    "enabled": true,
+    "site_token": "007b6c670f084ff98899a883aaeab84b",
+    "hostname": "kyttmacmanus.github.io",
+    "path_prefix": "/drones-helping-people-preview/"
+  }
 }

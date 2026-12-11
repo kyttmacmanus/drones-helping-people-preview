@@ -22,7 +22,21 @@ assert 'v='+policy['asset_cache_version'] in (ROOT/'assets/branding.js').read_te
 # A read-only check must not leave untracked bytecode in the publish checkout.
 sys.dont_write_bytecode = True
 from audit_public_copy import audit_site
+from analytics_policy import ASSET as ANALYTICS_ASSET, PAGES as ANALYTICS_PAGES, config as analytics_config, render as analytics_loader, runtime_urls
 assert not audit_site(ROOT,read(ROOT/'.github/public-copy-policy.json')),'Public-copy policy failed'
+analytics=analytics_config(policy)
+assert (ROOT/ANALYTICS_ASSET).read_text(encoding='utf-8').replace('\r\n','\n')==analytics_loader(analytics),'Analytics loader differs from the reviewed scope/configuration'
+from html.parser import HTMLParser
+class AnalyticsTags(HTMLParser):
+    def __init__(self):super().__init__();self.count=0
+    def handle_starttag(self,tag,attributes):
+        attributes=dict(attributes)
+        if tag=='script' and urlsplit(attributes.get('src','')).path==ANALYTICS_ASSET:
+            assert 'defer' in attributes;self.count+=1
+for name in policy['root_files']:
+    if name.endswith('.html'):
+        tags=AnalyticsTags();tags.feed((ROOT/name).read_text(encoding='utf-8'))
+        assert tags.count==(1 if name in ANALYTICS_PAGES else 0),name+': analytics injection count'
 allowed = set(policy['root_files'] + policy['asset_files'] + policy['data_files'])
 catalog = read(ROOT / 'assets/data/visual-catalog.json')
 assert catalog and len({row['id'] for row in catalog})==len(catalog)
@@ -131,7 +145,7 @@ for name in sorted(allowed):
             for url in re.findall(r'https?://[^\s<>"\x27\\)\]]+', value):
                 url = url.rstrip('.,;')
                 host = urlsplit(url).hostname
-                assert host in {'kyttmacmanus.github.io', 'www.w3.org', 'www.sitemaps.org'} or url in references, name + ': unreviewed external URL'
+                assert host in {'kyttmacmanus.github.io', 'www.w3.org', 'www.sitemaps.org'} or url in references or url in runtime_urls(name,policy), name + ': unreviewed external URL'
     if path.suffix.lower() in {'.jpg', '.jpeg', '.png', '.webp', '.avif'}:
         with Image.open(path) as image:
             assert not image.getexif() and not any(key.lower() in {'exif', 'xmp', 'xml:com.adobe.xmp', 'comment', 'photoshop'} for key in image.info), name + ': embedded metadata'
